@@ -8,7 +8,7 @@ Eine genaue Anleitung zum Firmware backen und aktuelle Releaseinformationen find
 ```bash
 git clone https://github.com/freifunk-gluon/gluon.git gluon -b RELEASE
 cd gluon
-git clone https://github.com/ffharz/site-ffharz.git site
+git clone https://github.com/ffharz/site.git site
 cd ..
 git clone https://github.com/ffharz/gluon-package.git
 cp -r gluon-package/*-* gluon/package
