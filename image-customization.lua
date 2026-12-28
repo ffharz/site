@@ -22,7 +22,6 @@ packages {
     'iwinfo',
     'ffharz-reboot',
     'ffharz-fastd',
-    'ffho-node-tuning',
     'gluon-ssid-changer',
     'gluon-alfred',
     'gluon-authorized-keys',
