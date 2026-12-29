@@ -3,7 +3,7 @@
 #		gluon relies on
 #			opkg compare-versions "$1" '>>' "$2"
 #		to decide if a version is newer or not.
-DEFAULT_GLUON_RELEASE := 2025.1.3~$(shell date  '+%Y%m%d')
+DEFAULT_GLUON_RELEASE := 2026.1~$(shell date  '+%Y%m%d')
 
 GLUON_MULTIDOMAIN=1
 
